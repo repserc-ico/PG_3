@@ -38,26 +38,29 @@ while True:
         print("あいこでした")
         even += 1
     else:
-        if you == 'r' and com == 's':
-            print("あなたの勝ちです")
-            win += 1
-        else:
-            print("あなたの負けです")
-            lose += 1
+        if you == 'r':
+            if com == 's':
+                print("あなたの勝ちです")
+                win += 1
+            else:
+                print("あなたの負けです")
+                lose += 1
 
-        if you == 's' and com == 'p':
-            print("あなたの勝ちです")
-            win += 1
-        else:
-            print("あなたの負けです")
-            lose += 1
+        if you == 's':
+            if com == 'p':
+                print("あなたの勝ちです")
+                win += 1
+            else:
+                print("あなたの負けです")
+                lose += 1
 
-        if you == 'p' and com == 'r':
-            print("あなたの勝ちです")
-            win += 1
-        else:
-            print("あなたの負けです")
-            lose += 1
+        if you == 'p':
+            if com == 'r':
+                print("あなたの勝ちです")
+                win += 1
+            else:
+                print("あなたの負けです")
+                lose += 1
 #whileループの終わり
 
 #プログラムの終わり
